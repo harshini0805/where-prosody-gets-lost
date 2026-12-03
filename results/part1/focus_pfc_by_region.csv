@@ -1,0 +1,9 @@
+condition,region,d_peak_st,d_range_st,d_dB,duration_ratio
+s1_emph_w1,on-focus,5.09,8.41,-0.79,1.56
+s1_emph_w1,post-focus,-0.18,-0.01,-1.94,0.97
+s1_emph_w2,on-focus,0.4,0.29,1.9,1.18
+s1_emph_w2,post-focus,2.98,2.6,1.6,1.05
+s1_emph_w2,pre-focus,0.44,0.92,0.31,0.91
+s1_emph_w4,on-focus,5.75,6.51,4.66,1.62
+s1_emph_w4,post-focus,-3.31,-3.11,-3.48,0.77
+s1_emph_w4,pre-focus,-0.44,0.01,-1.44,0.82

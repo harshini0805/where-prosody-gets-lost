@@ -1,0 +1,15 @@
+,,,terminal_st,terminal_st,terminal_slope_st_per_s,terminal_slope_st_per_s
+,,,mean,std,mean,std
+language,sentence,condition,,,,
+english,en1,question,4.59,0.44,9.16,2.29
+english,en1,statement,-2.64,0.27,0.23,2.87
+english,en2,question,-0.34,0.18,23.17,9.72
+english,en2,statement,-2.46,1.55,-3.06,8.46
+english,en3,question,2.83,1.8,-3.68,9.26
+english,en3,statement,2.48,0.57,-2.45,10.35
+tamil,s1,question,-2.36,0.3,-8.05,2.52
+tamil,s1,statement,-1.97,0.11,-2.7,1.66
+tamil,s2,question,-2.7,0.59,-3.46,1.14
+tamil,s2,statement,-2.57,0.87,-4.66,1.5
+tamil,s3,question,-2.97,0.93,-2.22,1.44
+tamil,s3,statement,-2.25,0.51,-10.43,1.1

@@ -1,0 +1,18 @@
+{
+  "pitch_floor_Hz": 149,
+  "pitch_ceiling_Hz": 411,
+  "method": "two-pass (De Looze & Hirst 2008)",
+  "first_pass_range_hz": [
+    75,
+    600
+  ],
+  "q25_hz": 198.2,
+  "q75_hz": 274.1,
+  "semitone_reference_Hz": 233.2,
+  "pitch_method": "raw autocorrelation (parselmouth bundles Praat 6.1; filtered AC needs Praat >= 6.4)",
+  "time_step_s": 0.01,
+  "pause_min_s": 0.25,
+  "pause_rule": "internal silence >= 250 ms (De Jong & Bosker 2013); 80-250 ms silences reported separately (stop closures)",
+  "silence_threshold": "max intensity - 25.0 dB",
+  "main_take": 1
+}

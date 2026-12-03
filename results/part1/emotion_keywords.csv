@@ -1,0 +1,11 @@
+emotion,word_idx,word,d_mean_st,d_rel_dB,share_of_F0_change,shape_neutral,shape_emotion
+s1_happy,1,Nalini,0.592,-0.193,0.101,M-rise,B-bucket (fall-rise)
+s1_happy,2,nettu,0.027,-0.77,0.005,B-bucket (fall-rise),M-bucket (fall-rise)
+s1_happy,3,sayangalam,-0.867,-1.081,0.148,M-bucket (fall-rise),M-bucket (fall-rise)
+s1_happy,4,Maduraikku,0.378,1.517,0.065,M-bucket (fall-rise),M-bucket (fall-rise)
+s1_happy,5,vandha,3.983,4.259,0.681,M-fall,M-hat (rise-fall)
+s1_angry,1,Nalini,2.105,0.071,0.131,M-rise,B-hat (rise-fall)
+s1_angry,2,nettu,2.462,-5.838,0.154,B-bucket (fall-rise),B-hat (rise-fall)
+s1_angry,3,sayangalam,4.115,2.899,0.257,M-bucket (fall-rise),B-rise
+s1_angry,4,Maduraikku,5.519,0.711,0.345,M-bucket (fall-rise),B-bucket (fall-rise)
+s1_angry,5,vandha,1.812,-0.228,0.113,M-fall,B-bucket (fall-rise)

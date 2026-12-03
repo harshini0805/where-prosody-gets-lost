@@ -1,0 +1,22 @@
+# Python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large third-party models (download via notebook, don't commit)
+Fastspeech2_HS/
+*.pth
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Audacity project files (export WAVs instead)
+*.aup3
+*.aup3-*
+results/part1/plots_all_files.zip
+results/part1/contours.zip
